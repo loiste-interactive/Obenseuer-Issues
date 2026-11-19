@@ -22,6 +22,7 @@
 * Added Disinfectant
 * Added Chlorine
 * Added Stone block
+* Fixed LMAO Tables not giving chemical refinery recipes
 
 ## Kino
 
