@@ -16,6 +16,8 @@
 * Added Chlorine
 * Added Fuel rod
 * Added Stone block
+* Added Boilersuit
+* Tablet and mobile phone now has alarm clock functionality
 
 ## Recipes
 
