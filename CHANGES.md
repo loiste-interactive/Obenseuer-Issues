@@ -17,7 +17,7 @@
 * Added Fuel rod
 * Added Stone block
 * Added Boilersuit
-* Tablet and mobile phone now has alarm clock functionality
+* Tablet and mobile phone now have alarm clock functionality
 
 ## Recipes
 
