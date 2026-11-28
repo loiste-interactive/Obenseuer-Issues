@@ -34,7 +34,7 @@
 
 ## Start
 
-* Sleeping bag can now be taken from the chair
+* Sleeping bag can now be taken from the bench
 
 # November 3rd 2026 (Version 0.5.19)
 
