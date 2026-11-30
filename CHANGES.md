@@ -17,6 +17,7 @@
 ## Furniture
 
 * Adjusted coffee machine price
+* Added thermometer
 
 ## Items
 
