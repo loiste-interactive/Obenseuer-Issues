@@ -1,5 +1,6 @@
 # Upcoming
 
+* Added temperature system (mostly affects sleeping)
 * Changed the text for unimplemented objectives from "Cannot be completed in the current version" to "Not yet implemented in the game"
 * Ore veins now don't give (common) rocks.
 * Fixed salt not respawning in Bazaar shops
