@@ -24,6 +24,9 @@
 * Added Fuel rod
 * Added Stone block
 * Added Boilersuit
+* Added Smartwatch
+* Added some Welhö stuff
+* Added light oil
 * Tablet and mobile phone now have alarm clock functionality
 
 ## Recipes
