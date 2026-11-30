@@ -19,6 +19,10 @@
 * Adjusted coffee machine price
 * Added thermometer
 
+## Blueprints
+
+* Added thermometer
+
 ## Items
 
 * Added Chlorine
