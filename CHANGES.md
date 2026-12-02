@@ -5,6 +5,7 @@
 * Ore veins now don't give (common) rocks.
 * Fixed salt not respawning in Bazaar shops
 * Fixed recipe menu always showing power consumption of the machine (issue [#6520](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6520))
+* Fixed not being able to fill liquid storages to the brim (issue [#6599](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6599))
 
 ## Tenement System
 
