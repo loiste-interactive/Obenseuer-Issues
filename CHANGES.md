@@ -38,6 +38,7 @@
 * Added Boilersuit
 * Added Smartwatch
 * Added some Welhö stuff
+* Added thermometer
 * Added light oil
 * Tablet and mobile phone now have alarm clock functionality
 
@@ -47,6 +48,7 @@
 * Added Chlorine
 * Added Stone block
 * Added Light Oil
+* Added extract mercury
 * Fixed LMAO Tables not giving chemical refinery recipes
 
 ## Kino
