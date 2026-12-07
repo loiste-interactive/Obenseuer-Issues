@@ -41,6 +41,7 @@
 * Added some Welhö stuff
 * Added thermometer
 * Added light oil
+* Added gamba
 * Tablet and mobile phone now have alarm clock functionality
 
 ## Recipes
