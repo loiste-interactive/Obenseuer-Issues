@@ -25,6 +25,9 @@
 
 * Adjusted coffee machine price
 * Added thermometer
+* Added jail bed
+* Added minitrain bed
+* Added RTG
 * Fixed lost socks appearing in player's washing machine (issue [#6597](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6597))
 
 ## Blueprints
