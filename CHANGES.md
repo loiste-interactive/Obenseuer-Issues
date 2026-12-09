@@ -1,12 +1,20 @@
 # Upcoming
 
 * Added temperature system (mostly affects sleeping)
-* Added schedules for NPCs
 * Changed the text for unimplemented objectives from "Cannot be completed in the current version" to "Not yet implemented in the game"
 * Ore veins now don't give (common) rocks.
 * Fixed salt not respawning in Bazaar shops
 * Fixed recipe menu always showing power consumption of the machine (issue [#6520](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6520))
 * Fixed not being able to fill liquid storages to the brim (issue [#6599](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6599))
+
+## NPCs
+
+* Added schedules for NPCs
+* Added the ability for NPCs to call the cops
+* Added the ability for NPCs to hear the player's footsteps, doors opening/closing, and other sounds
+* Added the ability for NPCs to follow the player while they're trespassing
+* Added the ability for NPCs to flee and get the cops when attacked by the player
+* Wearing certain items, such as the White Mask, now makes robbing/trespassing easier
 
 ## Tenement System
 
