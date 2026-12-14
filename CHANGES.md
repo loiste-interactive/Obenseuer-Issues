@@ -51,6 +51,7 @@
 ## Blueprints
 
 * Added thermometer
+* Added camping stove
 
 ## Items
 
