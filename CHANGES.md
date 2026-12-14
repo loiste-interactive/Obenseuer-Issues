@@ -17,6 +17,7 @@
 * Added the ability for NPCs to follow the player while they're trespassing
 * Added the ability for NPCs to flee and get the cops when attacked by the player
 * Wearing certain items, such as the White Mask, now makes robbing/trespassing easier
+* Pera now buys alcohol and smokes
 
 ## Tenement System
 
