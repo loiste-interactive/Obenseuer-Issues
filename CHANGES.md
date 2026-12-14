@@ -42,6 +42,10 @@
 * Added minitrain bed
 * Added RTG
 * Added pizza oven
+* Added electric radiator
+* Added electric heater
+* Added gas heater
+* Added camping stove
 * Fixed lost socks appearing in player's washing machine (issue [#6597](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6597))
 
 ## Blueprints
