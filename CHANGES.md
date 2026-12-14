@@ -20,6 +20,7 @@
 
 ## Tenement System
 
+* Water upgrade now control the type of water what tenement faucets have
 * Fixed evicted tenants standing next to the tenement entrance (issue [#6620](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6620))
 
 ## Options Menu
