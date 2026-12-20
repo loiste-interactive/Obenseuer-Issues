@@ -8,6 +8,7 @@
 * Fixed not being able to fill liquid storages to the brim (issue [#6599](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6599))
 * Fixed sauna being too good against smv (issue [#6638](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6638))
 * Fixed toilet srhinking player (issue [#6660](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6660))
+* Fixed player likes to sleep on cold concrete (issue [#6665](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6665))
 * Bunch of minitrain fixes
 
 ## NPCs
