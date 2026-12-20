@@ -75,6 +75,7 @@
 * Added Light Oil
 * Added extract mercury
 * Fixed LMAO Tables not giving chemical refinery recipes
+* Fixed some unobtainable recipes
 
 ## Kino
 
