@@ -7,6 +7,7 @@
 * Fixed recipe menu always showing power consumption of the machine (issue [#6520](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6520))
 * Fixed not being able to fill liquid storages to the brim (issue [#6599](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6599))
 * Fixed sauna being too good against smv (issue [#6638](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6638))
+* Fixed toilet srhinking player (issue [#6660](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6660))
 * Bunch of minitrain fixes
 
 ## NPCs
