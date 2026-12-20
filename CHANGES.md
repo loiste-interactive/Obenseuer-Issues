@@ -78,6 +78,7 @@
 * Added extract mercury
 * Fixed LMAO Tables not giving chemical refinery recipes
 * Fixed some unobtainable recipes
+* Fixed insta-crafting difficulty not generating any biogas
 
 ## Kino
 
