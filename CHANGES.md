@@ -68,6 +68,7 @@
 * Added thermometer
 * Added light oil
 * Added gamba
+* Added hard hat with hearing protection
 * Tablet and mobile phone now have alarm clock functionality
 
 ## Recipes
@@ -77,6 +78,7 @@
 * Added Stone block
 * Added Light Oil
 * Added extract mercury
+* Added hard hat with hearing protection
 * Fixed LMAO Tables not giving chemical refinery recipes
 * Fixed some unobtainable recipes
 * Fixed insta-crafting difficulty not generating any biogas
