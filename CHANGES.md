@@ -71,6 +71,7 @@
 * Added gamba
 * Added hard hat with hearing protection
 * Tablet and mobile phone now have alarm clock functionality
+* Paint can now be used on tenement walls
 
 ## Recipes
 
