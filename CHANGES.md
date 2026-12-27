@@ -27,6 +27,7 @@
 * Added sewage system
 * Player can now fill swimming pool with any liquid they like
 * Water upgrade now control the type of water what tenement faucets have
+* Player apartment floors and ceilings can now be customized
 * Fixed evicted tenants standing next to the tenement entrance (issue [#6620](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6620))
 * Fixed woodpaneling on bare walls looking like wallpaper
 
