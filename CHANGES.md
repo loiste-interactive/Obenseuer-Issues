@@ -52,6 +52,7 @@
 * Added electric heater
 * Added gas heater
 * Added camping stove
+* Added Laminate flooring
 * Placing machines on pool now causes the machines to break
 * Fixed lost socks appearing in player's washing machine (issue [#6597](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6597))
 
