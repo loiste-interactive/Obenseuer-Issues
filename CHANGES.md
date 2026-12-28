@@ -22,6 +22,12 @@
 * Wearing certain items, such as the White Mask, now makes robbing/trespassing easier
 * Pera now buys alcohol and smokes
 
+## Inventory
+
+* Fixed some issues with combining liquids (issue [#6572](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6572))
+* Fixed sorting filling empty containers of the same type (issue [#6699](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6699))
+* Fixed headlamp missing UI hotkey hint (issue [#6698](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6698))
+
 ## Tenement System
 
 * Added sewage system
@@ -75,6 +81,7 @@
 * Added hard hat with hearing protection
 * Tablet and mobile phone now have alarm clock functionality
 * Paint can now be used on tenement walls
+* Fixed being able to smoke cigarettes with empty lighter (issue [#6691](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6691))
 
 ## Recipes
 
