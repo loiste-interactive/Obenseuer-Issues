@@ -96,6 +96,12 @@
 * Fixed some unobtainable recipes
 * Fixed insta-crafting difficulty not generating any biogas
 
+## Mines
+
+* Fixed exiting a moving minitrain leaving the player frozen in mid-air until they move (issue [#6654](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6654))
+* Fixed exiting a minitrain while holding the brake (Space) causing the player to immediately jump (issue [#6652](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6652))
+* Fixed the dashboard and speedometer of a coupled rear locomotive lighting up while its fuel gauge displays empty (issue [#6653](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6653))
+
 ## Kino
 
 * Fixed trashcan ownership
