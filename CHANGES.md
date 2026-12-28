@@ -27,7 +27,7 @@
 * Fixed some issues with combining liquids (issue [#6572](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6572))
 * Fixed sorting filling empty containers of the same type (issue [#6699](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6699))
 * Fixed headlamp missing UI hotkey hint (issue [#6698](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6698))
-* Fixed being able to euplicate merchant backpacks (issue [#6680](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6680))
+* Fixed being able to duplicate merchant backpacks (issue [#6680](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6680))
 
 ## Tenement System
 
