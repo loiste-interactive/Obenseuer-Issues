@@ -11,6 +11,9 @@
 * Fixed player likes to sleep on cold concrete (issue [#6665](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6665))
 * Fixed certificate values not scaling with difficulty settings (issue [#6681](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6681))
 * Fixed clinic getting treatment without 100 OC diagnosis (issue [#6584](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6584))
+* Fixed not being able to use numpad keys to type phone numbers (issue [#6610](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6610))
+* Fixed animal farming exploit (issue [#6624](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6624))
+* Fixed OC money exchange and Casino not restocking money (issue [#6537](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6537))
 * Bunch of minitrain fixes
 
 ## NPCs
@@ -66,6 +69,7 @@
 * Placing machines on pool now causes the machines to break
 * Fixed lost socks appearing in player's washing machine (issue [#6597](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6597))
 * Fixed starting another craft just as furniture finishes crafting consuming materials without producing anything (issue [#6693](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6693))
+* Fixed Watering Can turning into Ashtray (issue [#6603](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6603))
 
 ## Blueprints
 
@@ -100,6 +104,11 @@
 * Fixed LMAO Tables not giving chemical refinery recipes
 * Fixed some unobtainable recipes
 * Fixed insta-crafting difficulty not generating any biogas
+* Fixed Salted Pork quality issue (issue [#6606](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6606))
+
+## Trade Road
+
+* Fixed barrel collision issue (issue [#6615](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6615))
 
 ## Mines
 
