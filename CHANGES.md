@@ -14,6 +14,7 @@
 * Fixed not being able to use numpad keys to type phone numbers (issue [#6610](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6610))
 * Fixed animal farming exploit (issue [#6624](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6624))
 * Fixed OC money exchange and Casino not restocking money (issue [#6537](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6537))
+* Fixed held items causing crashes after loading a save (issue [#6582](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6582))
 * Bunch of minitrain fixes
 
 ## NPCs
