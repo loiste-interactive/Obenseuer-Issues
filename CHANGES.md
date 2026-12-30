@@ -39,6 +39,7 @@
 * Fixed evicted tenants standing next to the tenement entrance (issue [#6620](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6620))
 * Fixed woodpaneling on bare walls looking like wallpaper
 * Fixed contained items disappearing when placing furniture (issue [#6589](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6589))
+* Fixed generators and other furniture sometimes playing sounds in the wrong locations (issue [#6607](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6607))
 
 ## Options Menu
 
