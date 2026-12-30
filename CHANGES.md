@@ -10,6 +10,7 @@
 * Fixed toilet srhinking player (issue [#6660](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6660))
 * Fixed player likes to sleep on cold concrete (issue [#6665](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6665))
 * Fixed certificate values not scaling with difficulty settings (issue [#6681](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6681))
+* Fixed clinic getting treatment without 100 OC diagnosis (issue [#6584](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6584))
 * Bunch of minitrain fixes
 
 ## NPCs
@@ -37,6 +38,7 @@
 * Player apartment floors and ceilings can now be customized
 * Fixed evicted tenants standing next to the tenement entrance (issue [#6620](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6620))
 * Fixed woodpaneling on bare walls looking like wallpaper
+* Fixed contained items disappearing when placing furniture (issue [#6589](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6589))
 
 ## Options Menu
 
@@ -62,6 +64,7 @@
 * Added Laminate flooring
 * Placing machines on pool now causes the machines to break
 * Fixed lost socks appearing in player's washing machine (issue [#6597](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6597))
+* Fixed starting another craft just as furniture finishes crafting consuming materials without producing anything (issue [#6693](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6693))
 
 ## Blueprints
 
@@ -83,6 +86,7 @@
 * Tablet and mobile phone now have alarm clock functionality
 * Paint can now be used on tenement walls
 * Fixed being able to smoke cigarettes with empty lighter (issue [#6691](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6691))
+* Fixed being able recharge flashlight with unbought batteries (issue [#6523](https://github.com/loiste-interactive/Obenseuer-Issues/issues/6523))
 
 ## Recipes
 
