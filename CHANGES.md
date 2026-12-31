@@ -2,7 +2,7 @@
 
 ## Tenement System
 
-* Fixed the Makeshift yard upgrade always being visible
+* Fixed the Makeshift yard upgrade always being visible (Private Playtest)
 
 # December 31st 2026 (Version 0.5.20) - Private Playtest
 
