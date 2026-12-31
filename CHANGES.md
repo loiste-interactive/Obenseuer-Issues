@@ -13,6 +13,7 @@
 
 * Added locked doors, cameras and trespassign areas
 * Fixed navigation
+* Fixed guards not reacting to crime
 
 # December 31st 2026 (Version 0.5.20) - Private Playtest
 
