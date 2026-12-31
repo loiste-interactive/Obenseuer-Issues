@@ -1,5 +1,9 @@
 # Upcoming
 
+## Tenement System
+
+* Fixed the Makeshift yard upgrade always being visible
+
 # December 31st 2026 (Version 0.5.20) - Private Playtest
 
 * Added temperature system (mostly affects sleeping)
