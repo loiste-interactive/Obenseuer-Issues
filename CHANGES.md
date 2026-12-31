@@ -12,6 +12,7 @@
 ## Bassment
 
 * Added locked doors, cameras and trespassign areas
+* Fixed navigation
 
 # December 31st 2026 (Version 0.5.20) - Private Playtest
 
