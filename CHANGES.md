@@ -19,7 +19,7 @@
 
 ## NPCs
 
-* Added schedules for NPCs
+* Added schedules for NPCs (Playtest: Trade Road)
 * Added the ability for NPCs to call the cops
 * Added the ability for NPCs to hear the player's footsteps, doors opening/closing, and other sounds
 * Added the ability for NPCs to follow the player while they're trespassing
