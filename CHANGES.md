@@ -4,6 +4,10 @@
 
 * Fixed the Makeshift yard upgrade always being visible (Private Playtest)
 
+## Furniture
+
+* Removed broken duplicate barrelstove blueprint
+
 ## Kolhola
 
 * Added a bell to call Arvid Vinter to the reception (Private Playtest)
