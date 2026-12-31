@@ -6,7 +6,7 @@
 
 ## Kolhola
 
-* Added a bell to call Arvid Vinter to the reception
+* Added a bell to call Arvid Vinter to the reception (Private Playtest)
 
 # December 31st 2026 (Version 0.5.20) - Private Playtest
 
